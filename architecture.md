@@ -1,0 +1,2 @@
+Welcome to the discovery wiki!
+![spring cloud netflix eureka](https://www.google.com/imgres?imgurl=https%3A%2F%2Fpiotrminkowski.files.wordpress.com%2F2018%2F04%2Fspring-cloud-31.png%3Fw%3D700&imgrefurl=https%3A%2F%2Fpiotrminkowski.com%2F2018%2F04%2F26%2Fquick-guide-to-microservices-with-spring-boot-2-0-eureka-and-spring-cloud%2F&docid=wZboTibKnX2TbM&tbnid=EPlyQyFNtl70qM%3A&vet=10ahUKEwjb3piM66HnAhWS2aQKHcyPA_YQMwhdKAcwBw..i&w=700&h=503&bih=728&biw=1440&q=spring%20cloud%20netflix%20eureka&ved=0ahUKEwjb3piM66HnAhWS2aQKHcyPA_YQMwhdKAcwBw&iact=mrc&uact=8)
